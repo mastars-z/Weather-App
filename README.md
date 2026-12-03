@@ -34,7 +34,7 @@ A responsive weather application that allows users to search for cities, check c
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com/mastars-z/Weather-App.git
    ```
 
 2. Open the project folder.
